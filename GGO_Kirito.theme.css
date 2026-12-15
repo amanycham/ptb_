@@ -1,0 +1,36 @@
+/**
+ * @name GGO Kirito
+ * @author VaporousCreeper
+ * @version 1.4.0
+ * @description A theme with Kirito and Deathgun fighting in GGO (Gun Gale Online). Self-hosted from amanycham/ptb_.
+ * @source https://github.com/amanycham/ptb_
+ * @updateUrl https://amanycham.github.io/ptb_/GGO_Kirito.theme.css
+ */
+
+/* 本体CSSは自分のGitHub Pagesから読み込む（デプロイ先: amanycham/ptb_ の main ブランチ） */
+@import url('https://amanycham.github.io/ptb_/core.css');
+
+:root{
+     --background: url('https://images.alphacoders.com/632/632525.png');
+     --activetext-colour: white;
+
+     --primary1-colour: red;
+     --primary2-colour: rgba(255,0,0,0.5);
+     --primary3-colour: rgba(100,0,0,0.6);
+     --primary4-colour: rgba(100,0,0,0.4);
+
+     --secondary1-colour: rgba(50,50,50,0.3);
+     --secondary2-colour: rgba(100,100,100,0.5);
+     --secondary3-colour: rgba(0,0,0,0.6);
+     --secondary4-colour: rgba(0,0,0,0.3);
+}
+
+/*
+Theme Owned and Made by VaporousCreeper#9514
+Original: https://github.com/VaporousCreeper/BetterDiscord-ThemesAndPlugins/tree/master/Themes/GGO_Kirito
+License: MIT (see LICENSE in this repository)
+
+Background Img: https://images.alphacoders.com/632/632525.png
+
+The items above are not owned by me, They go to their respective owners.
+*/
