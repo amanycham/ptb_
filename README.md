@@ -11,6 +11,7 @@ BetterDiscordテーマ「GGO Kirito」（作者: VaporousCreeper、MITライセ�
 |---|---|
 | `GGO_Kirito.theme.css` | BetterDiscordに入れるテーマファイル。本体CSSを自分のPagesから `@import` する |
 | `core.css` | テーマ本体CSS（元リポジトリからコピー、MITライセンス） |
+| `background.png` | 背景画像（2834×1464）。テーマは自分のPagesのこの画像を参照する |
 | `index.html` | Pagesのトップページ（ダウンロード案内） |
 | `.nojekyll` | GitHub PagesでJekyll処理を無効化 |
 | `LICENSE` | 元テーマのMITライセンス（コピー時に必須） |
@@ -41,9 +42,9 @@ BetterDiscordテーマ「GGO Kirito」（作者: VaporousCreeper、MITライセ�
 
 ## 注意
 
-- 背景画像は外部URL（images.alphacoders.com）を参照している。完全に自分の配信にしたい場合は
-  画像をこのリポジトリに入れて `--background` のURLを
-  `https://amanycham.github.io/ptb_/background.png` のように差し替える。
+- 背景画像はこのリポジトリの `background.png` を自分のPagesから配信している
+  （`https://amanycham.github.io/ptb_/background.png`）。
+  元画像: https://images.alphacoders.com/632/632525.png（権利は各権利者に帰属）
 - Pagesを有効化していない間は `@import` 先が404になりテーマが効かない。
   その場合は `@import` を jsDelivr 経由に差し替えるとPagesなしでも動く:
   `https://cdn.jsdelivr.net/gh/amanycham/ptb_@main/core.css`
