@@ -1,0 +1,8 @@
+src
+wrangler.toml
+.assetsignore
+README.md
+LICENSE
+.nojekyll
+index.html
+.git

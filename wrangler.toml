@@ -1,0 +1,14 @@
+# GGO Kirito 身内用ツール（Cloudflare Workers）
+# デプロイ: Cloudflareダッシュボードでこのリポジトリを Workers Builds に
+# 連携し、デプロイコマンドを `npx wrangler deploy` にする（ビルドコマンド不要）。
+# ローカルなら `npx wrangler deploy` でも可。
+name = "ptb"
+main = "src/worker.js"
+compatibility_date = "2025-01-01"
+
+# リポジトリ直下の core.css / background.png / GGO_Kirito.theme.css を
+# 静的アセットとして配信し、トップページ（ツール）だけ Worker が返す。
+[assets]
+directory = "."
+binding = "ASSETS"
+run_worker_first = ["/", "/index.html", "/healthz"]
